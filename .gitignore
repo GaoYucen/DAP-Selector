@@ -1,0 +1,25 @@
+# Compiled C++ shared libraries
+*.dylib
+*.so
+*.o
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Datasets (download from GitHub Releases)
+train/
+fresh/
+confirm/
+*.tar.gz
+
+# Regenerated figures
+figures/
